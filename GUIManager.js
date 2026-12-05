@@ -1091,7 +1091,7 @@ class GUIManager {
 // GLOBAL ACCESS
 // =====================================
 
-window.GUIManager = GUIManager;
+// window.GUIManager = GUIManager;
 // window.myGUI = gui;
 // window.mySlider = slider;
 
