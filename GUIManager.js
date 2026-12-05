@@ -1217,6 +1217,7 @@ console.log("Slider:", slider.getValue());
 // GLOBAL ACCESS
 // =====================================
 
+window.GUIManager = GUIManager;
 window.myGUI = gui;
 window.mySlider = slider;
 
