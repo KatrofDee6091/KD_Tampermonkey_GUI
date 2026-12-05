@@ -1074,143 +1074,17 @@ class GUIManager {
 
 }
 
-
-// =====================================
-// TEST GUI
-// =====================================
-
-
-const gui = new GUIManager({
-    title: "GUIManager v2.0",
-    width: "450px",
-    position: "top-right"
-});
-
-
-// =====================================
-// VERTICAL CONTAINER
-// =====================================
-
-const vertical = gui.addContainer({
-    direction: "vertical",
-    gap: "12px"
-});
-
-
-// Button
-gui.addButton({
-    label: "Start",
-    onClick: () => {
-        console.log("Started!");
-    }
-}, vertical);
-
-
-// Input
-const username = gui.addInput({
-    label: "Username",
-    value: "Guest"
-}, vertical);
-
-
-// =====================================
-// HORIZONTAL CONTAINER
-// =====================================
-
-const horizontal = gui.addContainer({
-    direction: "horizontal",
-    gap: "10px"
-});
-
-
-// Checkbox
-const checkbox = gui.addCheckbox({
-    label: "Enable",
-    checked: true,
-    onChange: value => {
-        console.log("Enabled:", value);
-    }
-}, horizontal);
-
-
-// Dropdown
-const dropdown = gui.addDropdown({
-    label: "Mode",
-    options: ["Easy", "Normal", "Hard"],
-    value: "Normal"
-}, horizontal);
-
-
-// =====================================
-// SLIDER
-// =====================================
-
-const slider = gui.addSlider({
-    label: "Volume",
-    min: 0,
-    max: 100,
-    step: 0.01,
-    value: 50.25,
-
-    onChange: value => {
-        console.log("Volume:", value);
-    }
-});
-
-
-// =====================================
-// HORIZONTAL SCROLL CONTAINER
-// =====================================
-
-const scrollContainer = gui.addContainer({
-    direction: "horizontal",
-    width: "100%",
-    height: "80px",
-    scrollX: true,
-    scrollY: false,
-    gap: "10px"
-});
-
-for (let i = 1; i <= 10; i++) {
-
-    gui.addButton({
-        label: "Button " + i
-    }, scrollContainer);
-}
-
-
-// =====================================
-// VERTICAL SCROLL CONTAINER
-// =====================================
-
-const verticalScroll = gui.addContainer({
-    direction: "vertical",
-    width: "100%",
-    height: "120px",
-    scrollY: true,
-    scrollX: false,
-    gap: "10px"
-});
-
-for (let i = 1; i <= 10; i++) {
-
-    gui.addButton({
-        label: "Item " + i
-    }, verticalScroll);
-}
-
-
 // =====================================
 // TEST VALUES
 // =====================================
 
-console.log("Username:", username.getValue());
+// console.log("Username:", username.getValue());
 
-console.log("Checkbox:", checkbox.getValue());
+// console.log("Checkbox:", checkbox.getValue());
 
-console.log("Dropdown:", dropdown.getValue());
+// console.log("Dropdown:", dropdown.getValue());
 
-console.log("Slider:", slider.getValue());
+// console.log("Slider:", slider.getValue());
 
 
 // =====================================
@@ -1218,8 +1092,8 @@ console.log("Slider:", slider.getValue());
 // =====================================
 
 window.GUIManager = GUIManager;
-window.myGUI = gui;
-window.mySlider = slider;
+// window.myGUI = gui;
+// window.mySlider = slider;
 
 // Console testing:
 // myGUI.minimize();
